@@ -43,7 +43,7 @@ The current research prototype includes or documents:
 - Open-source standards and existing infrastructure should be reused where possible.
 - Long-term sustainability requires real healthcare partners and operational ownership.
 
-**Main recommendation:** Do not build an entirely new healthcare platform. Develop the patient authorization, provenance, and portability capabilities while integrating established technologies.
+**Main recommendation:** Develop the patient authorization, provenance, and portability capabilities while integrating established technologies.
 
  
 
