@@ -199,37 +199,6 @@ These are **engineering acceptance targets for synthetic testing**, not clinical
 
 Follow engineering metrics with operational measures: time to obtain essential information, correctness of clinician interpretation, access failures, recovery burden, and deployment/support costs.
 
-## 10. Decisions Required at the Next Project Meeting
-
-1. **First use case:** Adopt cross-clinic continuity of care, or select a better-evidenced alternative.
-2. **Patient-carried mechanism:** Encrypted local record, portable access token with remote retrieval, or hybrid model.
-3. **Initial integration:** FHIR test server, OpenMRS test environment, or credential-wallet infrastructure.
-4. **Authorization roadmap:** Continue synthetic dual-unlock research while defining multiple patient factors, recovery and consent.
-5. **Next milestone:** Prioritize two-clinic synthetic demonstration over broad UI or platform expansion.
-6. **Ownership:** Assign leads for security, interoperability, clinical content, patient UX, and operational partnerships.
-
-### Recommended initial choices
-
-- Cross-clinic continuity of care.
-- A **hybrid access architecture**, to be confirmed through threat modeling and offline testing.
-- A **FHIR-compatible clinical test server** first.
-- Multiple patient-factor options and recovery mechanisms as explicit design requirements.
-- **Two-clinic synthetic end-to-end demonstration** as the next funded or scheduled milestone.
-
-## 11. Final Recommendation
-
-**Mission statement:**
-
-> Enable patients to securely authorize access to essential medical information across disconnected healthcare environments, while preserving record provenance, clinical history, and interoperability with existing health information systems.
-
-Project 85 should move forward, with a deliberately narrow scope: demonstrate that essential patient information created by one healthcare provider can be made available to another, with reliable authorization, clinically usable presentation, and verifiable provenance, without requiring the two providers to replace their existing systems.
-
-**Primary validation question:**
-
-> If a patient receives care at Clinic A and visits Clinic B tomorrow—with limited connectivity and no shared clinical database—can the second clinician securely obtain, understand, and assess the provenance of the essential information necessary for care?
-
-If the answer can be demonstrated under realistic constraints, Project 85 will have identified a focused contribution. If not, the failure modes should guide redesign before any larger deployment commitment.
-
 ## References and Verification Notes
 
 - Project 85 repository: https://github.com/PubInv/GDP2-project-85
