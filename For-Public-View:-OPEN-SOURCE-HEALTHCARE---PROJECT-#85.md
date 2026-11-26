@@ -62,7 +62,7 @@ If successfully developed and adopted, the project could help people maintain co
 
 ## Learn more
 
-**Open-source project:** [Public Invention / Global Patient Tracking](https://github.com/PubInv/GDP2-project-85) (GPL-3.0)
+**Open-source project:** [Public Invention / Global Patient Tracking](https://github.com/PubInv/GDP2-project-85) Affero GPL (AGPL)
 
 **Related projects:**
 
